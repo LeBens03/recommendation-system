@@ -80,3 +80,6 @@ coverage.xml
 
 # Keep local notebooks outputs out of git
 *.nbconvert.ipynb
+
+# Local Docs
+TP_IA_GL_SR.pdf
